@@ -8,7 +8,7 @@ Static website, ready for GitHub Pages preview. No build step, external fonts, J
 3. Check the home page and `/games/little-trades/privacy/` in an incognito browser. Do not enter the policy URL in Play Console until the review below is complete.
 
 ## Before public release — mandatory owner review
-- Replace all `[CONFIRM ...]` fields in privacy page with confirmed legal developer identity, dedicated support email and retention period. Add working mailto links in support and privacy. Confirm the email provider, actual handling of support data, retention, legal bases and international transfers.
+- The owner has confirmed the legal controller identity, dedicated Gmail support address (northvalleyinteractive@gmail.com) and retention of support correspondence for 12 months after resolution. Mailto links are configured in Support and Privacy. Review actual support handling, implement the retention period, and confirm legal bases and international transfers before release.
 - Remove pre-release draft notice and statements about future verification ONLY after final review, set an effective date. Do not claim legal compliance without reviewing the final policy.
 - Inspect release merged Android manifest, dependencies (including transitive SDKs), network behaviour, backup configuration, app store-provided diagnostics and analytics. Align privacy policy with actual data flows and Play Console Data safety. Review audience/children's requirements. Current policy describes the offline development build; it does not cover future RevenueCat, Firebase or advertising integrations. Update before enabling any of them.
 - Add privacy policy link in app settings and Play Console. Verify public access without login.
