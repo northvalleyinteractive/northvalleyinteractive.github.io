@@ -36,3 +36,9 @@ Static website, ready for GitHub Pages preview. No build step, external fonts, J
 - https://support.google.com/googleplay/android-developer/answer/10787469
 - https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 - https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+
+## Internal-testing alignment — 16 December 2026
+- Compared the website with private release candidate commit 43eb2c8: no public release claim, 12 free levels, 48 total, sequential progression, Beyond after level 48, native opt-out advertising ID and separate optional telemetry, verified store ownership, restricted reviewer session and local progress.
+- Added draft Terms of Service at /games/little-trades/terms/ and linked it from the game, support, privacy and footer. Before entering its URL in Play Console, verify the final trader identity/contact/address, consumer disclosures, tax/payment arrangements, support/update obligations and effective date. Do not treat this as legal approval.
+- No reviewer credentials or identity values are published. Promo redemption, live purchases/restore, RTDN, reviewer entitlement isolation, signed manifest/SDK runtime data, privacy retention/deletion and audience consent gates remain open until evidence is recorded. Do not claim production availability or final compliance.
+- Check public Pages URLs after deployment and verify the actual Privacy and Support links in the installed app. Sources: https://support.google.com/googleplay/android-developer/answer/17594752 and https://support.google.com/googleplay/answer/15574897 .
