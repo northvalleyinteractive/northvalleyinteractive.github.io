@@ -10,9 +10,14 @@ Static website, ready for GitHub Pages preview. No build step, external fonts, J
 ## Before public release — mandatory owner review
 - The owner has confirmed the legal controller identity, dedicated Gmail support address (northvalleyinteractive@gmail.com) and retention of support correspondence for 12 months after resolution. Mailto links are configured in Support and Privacy. Review actual support handling, implement the retention period, and confirm legal bases and international transfers before release.
 - Remove pre-release draft notice and statements about future verification ONLY after final review, set an effective date. Do not claim legal compliance without reviewing the final policy.
-- Inspect release merged Android manifest, dependencies (including transitive SDKs), network behaviour, backup configuration, app store-provided diagnostics and analytics. Align privacy policy with actual data flows and Play Console Data safety. Review audience/children's requirements. Current policy describes the offline development build; it does not cover future RevenueCat, Firebase or advertising integrations. Update before enabling any of them.
+- Inspect release merged Android manifest, dependencies (including transitive SDKs), network behaviour, backup configuration, app store-provided diagnostics and analytics. Align privacy policy with actual data flows and Play Console Data safety. Review audience/children's requirements. The updated M3 draft describes the implemented Firebase Analytics, Crashlytics, RevenueCat and Google Play Billing features. Compare against the signed Android release, verify actual telemetry defaults and withdrawal, retention settings, purchase verification, deletion procedures, processor terms and international transfer safeguards. Do not treat this draft as a final legal notice. The intended audience is teenagers and adults; verify regional consent capacity and Play Families requirements before enabling telemetry.
 - Add privacy policy link in app settings and Play Console. Verify public access without login.
 - Verify campaign/endless feature claims against final build; add actual screenshots and store link after publication. Do not publish private code or credentials in this repository.
+
+## M3 update — 16 December 2026
+- Privacy and Support now describe the intended Android release and its optional telemetry, purchase restoration and local progress.
+- The game page explains the planned free chapter and single paid unlock. Keep the pre-release status until store availability is verified.
+- Review the private game repository's `docs/privacy-data-inventory.md`, `docs/firebase-setup.md` and `docs/revenuecat-setup.md` against the signed release. Confirm the effective date and approve the final public policy before using it in store declarations.
 
 ## Paths
 - `index.html` — studio home
@@ -21,6 +26,12 @@ Static website, ready for GitHub Pages preview. No build step, external fonts, J
 - `games/little-trades/support/index.html` — support
 
 ## Sources for owner review
+- https://firebase.google.com/support/privacy/
+- https://firebase.google.com/docs/android/play-data-disclosure
+- https://support.google.com/analytics/answer/7667196
+- https://www.revenuecat.com/dpa
+- https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety
+- https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/
 - https://support.google.com/googleplay/android-developer/answer/10144311
 - https://support.google.com/googleplay/android-developer/answer/10787469
 - https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
