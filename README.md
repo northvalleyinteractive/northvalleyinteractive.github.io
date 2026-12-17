@@ -45,4 +45,6 @@ Static website, ready for GitHub Pages preview. No build step, external fonts, J
 
 ## Managed website content — 17 December 2026
 
-The home page and game, support, privacy and terms HTML are managed from the studio's approved public-safe source. Reconcile any direct edits with that source before synchronization. Site assets are maintained separately. Never add private source, internal run logs, credentials or customer information to this repository. Preserve internal-testing status and pre-release legal drafts until actual availability and final declarations are approved. Verify GitHub Pages after every content update.
+The home page and game, support, privacy and terms HTML are managed from the studio's approved public-safe source. Reconcile any direct edits with that source before synchronization. The shared stylesheet is also managed from the studio source. Binary artwork is maintained separately. Never add private source, internal run logs, credentials or customer information to this repository. Preserve internal-testing status and pre-release legal drafts until actual availability and final declarations are approved. Verify GitHub Pages after every content update.
+
+Mobile artwork preserves intrinsic aspect ratios; the hero and desktop game card may crop proportionally by design. Check mobile and desktop layouts after stylesheet changes.
