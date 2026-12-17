@@ -42,3 +42,7 @@ Static website, ready for GitHub Pages preview. No build step, external fonts, J
 - Added draft Terms of Service at /games/little-trades/terms/ and linked it from the game, support, privacy and footer. Before entering its URL in Play Console, verify the final trader identity/contact/address, consumer disclosures, tax/payment arrangements, support/update obligations and effective date. Do not treat this as legal approval.
 - No reviewer credentials or identity values are published. Promo redemption, live purchases/restore, RTDN, reviewer entitlement isolation, signed manifest/SDK runtime data, privacy retention/deletion and audience consent gates remain open until evidence is recorded. Do not claim production availability or final compliance.
 - Check public Pages URLs after deployment and verify the actual Privacy and Support links in the installed app. Sources: https://support.google.com/googleplay/android-developer/answer/17594752 and https://support.google.com/googleplay/answer/15574897 .
+
+## Managed website content — 17 December 2026
+
+The home page and game, support, privacy and terms HTML are managed from the studio's approved public-safe source. Reconcile any direct edits with that source before synchronization. Site assets are maintained separately. Never add private source, internal run logs, credentials or customer information to this repository. Preserve internal-testing status and pre-release legal drafts until actual availability and final declarations are approved. Verify GitHub Pages after every content update.
