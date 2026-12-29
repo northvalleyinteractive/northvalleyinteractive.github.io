@@ -11,3 +11,6 @@
 
 /* The whole card opens the game page; its buttons stay on top */
 .games-list .game-card{position:relative}.card-link{text-decoration:none}.card-link::after{content:"";position:absolute;inset:0;border-radius:14px}.game-card:hover .card-link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.card-link:focus-visible{outline:0}.card-link:focus-visible::after{outline:3px solid #bf8b39;outline-offset:4px}.game-card .game-actions{position:relative;z-index:1;pointer-events:none}.game-card .game-actions a{pointer-events:auto}
+
+/* Screens of a game played in landscape */
+.screenshot-grid.landscape{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:680px){.screenshot-grid.landscape{grid-template-columns:1fr}}
